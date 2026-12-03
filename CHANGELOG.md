@@ -12,6 +12,30 @@ pulls notes from — it's the minimum, the GitHub release page is the maximum.
 
 ## [Unreleased]
 
+## [2.14.3] - 2026-12-03
+
+> [Full notes](https://github.com/Kitsune-Den/KitsuneCommand/releases/tag/v2.14.3)
+> · Runs on game version V3.5. V3.5 removed the one-argument `Log.Error` and
+> `Log.Exception`, so on a V3.5 server KitsuneCommand threw "Method not found"
+> the moment anything logged an error, and the server could fail to finish
+> starting. Error logging now goes through Unity's own logger and the lines
+> land in the server log exactly as they did before. One build still covers
+> V3.2, V3.4 and V3.5, so there is a single download and nothing changes on
+> the game versions KitsuneCommand already supported. No schema or config
+> changes; minimum 7D2D version unchanged.
+
+### Fixed
+
+- **KitsuneCommand runs on game version V3.5.** V3.5 removed the one-argument
+  `Log.Error` and `Log.Exception` that the mod used, so on a V3.5 server it
+  threw "Method not found: void .Log.Error(string)" as soon as it reached any
+  code that logged an error, and the server could fail to finish starting.
+  Error logging now goes through Unity's own logger, which reaches the game's
+  log by the same route as before, so the lines still appear as ERR and EXC
+  exactly as they always did. One build covers V3.2, V3.4 and V3.5, so there
+  is still a single download, and nothing behaves differently on the game
+  versions KitsuneCommand already supported.
+
 ## [2.14.2] - 2026-11-25
 
 > [Full notes](https://github.com/Kitsune-Den/KitsuneCommand/releases/tag/v2.14.2)
@@ -1185,7 +1209,8 @@ The 2.0 cut, not a continuation of v1.x.
 
 ---
 
-[Unreleased]: https://github.com/Kitsune-Den/KitsuneCommand/compare/v2.14.2...HEAD
+[Unreleased]: https://github.com/Kitsune-Den/KitsuneCommand/compare/v2.14.3...HEAD
+[2.14.3]: https://github.com/Kitsune-Den/KitsuneCommand/compare/v2.14.2...v2.14.3
 [2.14.2]: https://github.com/Kitsune-Den/KitsuneCommand/compare/v2.14.1...v2.14.2
 [2.14.1]: https://github.com/Kitsune-Den/KitsuneCommand/compare/v2.14.0...v2.14.1
 [2.14.0]: https://github.com/Kitsune-Den/KitsuneCommand/compare/v2.13.1...v2.14.0
