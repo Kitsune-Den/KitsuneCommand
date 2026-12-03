@@ -23,7 +23,7 @@ namespace KitsuneCommand.Features
                 }
                 catch (Exception ex)
                 {
-                    Log.Error($"[KitsuneCommand] Failed to initialize feature '{feature.Name}': {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] Failed to initialize feature '{feature.Name}': {ex.Message}");
                 }
             }
 

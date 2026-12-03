@@ -78,7 +78,7 @@ namespace KitsuneCommand.Data
                 }
                 catch (Exception ex)
                 {
-                    Log.Error($"[KitsuneCommand] Migration failed: {migrationName} - {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] Migration failed: {migrationName} - {ex.Message}");
                     throw;
                 }
             }

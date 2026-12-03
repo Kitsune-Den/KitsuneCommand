@@ -67,12 +67,12 @@ namespace KitsuneCommand.Services
             }
             catch (HttpException ex)
             {
-                Log.Error($"[KitsuneCommand] Discord bot login failed: {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Discord bot login failed: {ex.Message}");
                 lock (_lock) { _running = false; }
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Discord bot start failed: {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Discord bot start failed: {ex.Message}");
                 lock (_lock) { _running = false; }
             }
         }

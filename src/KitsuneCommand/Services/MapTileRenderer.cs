@@ -138,8 +138,8 @@ namespace KitsuneCommand.Services
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] MapTileRenderer initialization failed: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsuneCommand] MapTileRenderer initialization failed: {ex.Message}");
+                KLog.Exception(ex);
                 return false;
             }
         }

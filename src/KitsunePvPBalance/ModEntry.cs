@@ -32,8 +32,8 @@ namespace KitsunePvPBalance
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsunePvPBalance] Failed to apply Harmony patches: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsunePvPBalance] Failed to apply Harmony patches: {ex.Message}");
+                KLog.Exception(ex);
             }
 
             Log.Out($"[KitsunePvPBalance] Initialized. Enabled={PvPDamageConfig.Enabled}, " +

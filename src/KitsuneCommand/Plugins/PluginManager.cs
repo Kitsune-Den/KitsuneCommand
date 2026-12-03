@@ -75,7 +75,7 @@ namespace KitsuneCommand.Plugins
                 }
                 catch (Exception ex)
                 {
-                    Log.Error($"[KitsuneCommand] Failed to initialize plugin '{plugin.Name}': {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] Failed to initialize plugin '{plugin.Name}': {ex.Message}");
                 }
             }
         }

@@ -94,8 +94,8 @@ namespace KitsuneCommand.Core
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Failed to apply Harmony patches: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsuneCommand] Failed to apply Harmony patches: {ex.Message}");
+                KLog.Exception(ex);
             }
         }
 
@@ -181,8 +181,8 @@ namespace KitsuneCommand.Core
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Startup step '{name}' failed; the rest of KC keeps running: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsuneCommand] Startup step '{name}' failed; the rest of KC keeps running: {ex.Message}");
+                KLog.Exception(ex);
             }
         }
 

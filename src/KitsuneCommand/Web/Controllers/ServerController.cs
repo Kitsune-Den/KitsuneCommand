@@ -245,7 +245,7 @@ namespace KitsuneCommand.Web.Controllers
                 }
                 catch (Exception ex)
                 {
-                    global::Log.Error($"[KitsuneCommand] Shutdown command failed: {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] Shutdown command failed: {ex.Message}");
                 }
             }, null);
 
@@ -310,7 +310,7 @@ namespace KitsuneCommand.Web.Controllers
                 }
                 catch (Exception ex)
                 {
-                    global::Log.Error($"[KitsuneCommand] In-game shutdown command failed: {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] In-game shutdown command failed: {ex.Message}");
                 }
             }, null);
 

@@ -211,7 +211,7 @@ namespace KitsuneCommand.Web.Controllers
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] GiveItem error: {ex}");
+                KLog.Error($"[KitsuneCommand] GiveItem error: {ex}");
                 return Content(System.Net.HttpStatusCode.InternalServerError,
                     ApiResponse.Error(500, $"Server error: {ex.Message}"));
             }

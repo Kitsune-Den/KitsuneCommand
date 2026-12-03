@@ -78,7 +78,7 @@ namespace KitsuneJoinDiag.Patches
                 // ERR level so it's visually obvious in Player.log — the
                 // failing player or their admin should be able to spot
                 // this block at a glance.
-                Log.Error(
+                KLog.Error(
                     "\n" +
                     "================================================================\n" +
                     "[KitsuneJoinDiag] CONNECTION FAILED — actual LiteNetLib reason:\n" +

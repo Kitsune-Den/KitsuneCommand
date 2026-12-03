@@ -61,8 +61,8 @@ namespace KitsuneCommand.Core
                 }
                 catch (Exception ex)
                 {
-                    Log.Error($"[KitsuneCommand] Error in event handler for {eventType.Name}: {ex.Message}");
-                    Log.Exception(ex);
+                    KLog.Error($"[KitsuneCommand] Error in event handler for {eventType.Name}: {ex.Message}");
+                    KLog.Exception(ex);
                 }
             }
         }
