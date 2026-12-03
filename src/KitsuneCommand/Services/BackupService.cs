@@ -272,7 +272,7 @@ namespace KitsuneCommand.Services
                 }
                 catch (Exception ex)
                 {
-                    global::Log.Error($"[KitsuneCommand] Scheduled backup failed: {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] Scheduled backup failed: {ex.Message}");
                 }
             }, null, intervalMs, intervalMs);
 

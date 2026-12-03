@@ -35,8 +35,8 @@ namespace KitsuneCommand.Web
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Failed to start web server on {_settings.WebUrl}: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsuneCommand] Failed to start web server on {_settings.WebUrl}: {ex.Message}");
+                KLog.Exception(ex);
                 throw;
             }
 
@@ -123,7 +123,7 @@ namespace KitsuneCommand.Web
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Request handler error: {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Request handler error: {ex.Message}");
                 try { ctx.Response.StatusCode = 500; ctx.Response.Close(); } catch { }
             }
         }
@@ -283,7 +283,7 @@ namespace KitsuneCommand.Web
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Login handler error: {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Login handler error: {ex.Message}");
                 try { WriteJson(ctx, 500, new { error = "server_error", error_description = ex.Message }); }
                 catch { }
             }

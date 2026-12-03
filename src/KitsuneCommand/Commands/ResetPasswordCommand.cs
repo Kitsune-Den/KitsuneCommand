@@ -100,7 +100,7 @@ namespace KitsuneCommand.Commands
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] kcresetpw failed: {ex}");
+                KLog.Error($"[KitsuneCommand] kcresetpw failed: {ex}");
                 console.Output($"Password reset failed: {ex.Message}");
             }
         }

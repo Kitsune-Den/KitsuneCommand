@@ -40,7 +40,7 @@ namespace KitsuneCommand.Features
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Failed to start feature '{Name}': {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Failed to start feature '{Name}': {ex.Message}");
             }
         }
 
@@ -56,7 +56,7 @@ namespace KitsuneCommand.Features
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Error stopping feature '{Name}': {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Error stopping feature '{Name}': {ex.Message}");
             }
         }
 

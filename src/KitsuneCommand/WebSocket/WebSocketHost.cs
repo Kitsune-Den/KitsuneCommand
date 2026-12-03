@@ -48,8 +48,8 @@ namespace KitsuneCommand.WebSocket
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Failed to start WebSocket server: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsuneCommand] Failed to start WebSocket server: {ex.Message}");
+                KLog.Exception(ex);
             }
         }
 

@@ -116,7 +116,7 @@ namespace KitsuneCommand.Features
             }
             catch (System.Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Failed to write {_serverConfigBakPath}: {ex.Message}");
+                KLog.Error($"[KitsuneCommand] Failed to write {_serverConfigBakPath}: {ex.Message}");
                 return false;
             }
         }

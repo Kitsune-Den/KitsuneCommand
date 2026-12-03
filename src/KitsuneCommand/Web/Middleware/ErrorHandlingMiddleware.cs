@@ -19,8 +19,8 @@ namespace KitsuneCommand.Web.Middleware
             }
             catch (Exception ex)
             {
-                Log.Error($"[KitsuneCommand] Unhandled error: {ex.Message}");
-                Log.Exception(ex);
+                KLog.Error($"[KitsuneCommand] Unhandled error: {ex.Message}");
+                KLog.Exception(ex);
 
                 context.Response.StatusCode = (int)HttpStatusCode.InternalServerError;
                 context.Response.ContentType = "application/json";

@@ -35,8 +35,8 @@ namespace KitsunePackRelayLauncher
             }
             catch (Exception ex)
             {
-                Log.Error("[KitsunePackRelayLauncher] Failed to apply Harmony patches: " + ex.Message);
-                Log.Exception(ex);
+                KLog.Error("[KitsunePackRelayLauncher] Failed to apply Harmony patches: " + ex.Message);
+                KLog.Exception(ex);
             }
         }
     }

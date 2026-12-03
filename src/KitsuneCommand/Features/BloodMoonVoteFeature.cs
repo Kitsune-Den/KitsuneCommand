@@ -291,7 +291,7 @@ namespace KitsuneCommand.Features
                 }
                 catch (Exception ex)
                 {
-                    Log.Error($"[KitsuneCommand] BloodMoonVote: Failed to execute skip: {ex.Message}");
+                    KLog.Error($"[KitsuneCommand] BloodMoonVote: Failed to execute skip: {ex.Message}");
                 }
             }, null);
         }
